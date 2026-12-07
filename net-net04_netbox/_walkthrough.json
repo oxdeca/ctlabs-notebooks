@@ -4,7 +4,8 @@
   "created_at": 1796616483.2048783,
   "recording_ids": [
     "fld_new_folder_1",
-    "fld_new_folder"
+    "fld_new_folder",
+    "fld_new_folder_2"
   ],
   "unintegrated_ids": [
 
@@ -23,6 +24,13 @@
       "recording_ids": [
         "md_getting_started",
         "cast_netbox_users_ad"
+      ]
+    },
+    "fld_new_folder_2": {
+      "title": "New Folder",
+      "collapsed": false,
+      "recording_ids": [
+
       ]
     }
   }
