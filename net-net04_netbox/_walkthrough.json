@@ -3,10 +3,10 @@
   "doc_type": "walkthrough",
   "created_at": 1796616483.2048783,
   "recording_ids": [
+    "fld_new_folder_1",
     "md_netbox_overview",
     "cast_netbox_users_ad",
-    "fld_new_folder",
-    "fld_new_folder_1"
+    "fld_new_folder"
   ],
   "unintegrated_ids": [
 
