@@ -32,7 +32,9 @@ Following users are available:
 | `jonesmi` | `secret123!` | user   |
 
 We login as `smithsc`
+
 ![image](images/image_20261206-233705_8ab14d.png)
 
 and once logged in see the dashboard
+
 ![image](images/image_20261206-233745_e266f3.png)
