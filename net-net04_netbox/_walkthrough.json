@@ -5,7 +5,6 @@
   "recording_ids": [
     "md_netbox_overview",
     "cast_netbox_users_ad",
-    "md_pynetbox",
     "fld_new_folder"
   ],
   "unintegrated_ids": [
@@ -16,7 +15,7 @@
       "title": "rest-api",
       "collapsed": false,
       "recording_ids": [
-
+        "md_pynetbox"
       ]
     }
   }
