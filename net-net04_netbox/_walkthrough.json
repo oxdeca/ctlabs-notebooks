@@ -4,7 +4,6 @@
   "created_at": 1796616483.2048783,
   "recording_ids": [
     "fld_new_folder_1",
-    "cast_netbox_users_ad",
     "fld_new_folder"
   ],
   "unintegrated_ids": [
@@ -22,7 +21,8 @@
       "title": "Netbox Overview",
       "collapsed": false,
       "recording_ids": [
-        "md_getting_started"
+        "md_getting_started",
+        "cast_netbox_users_ad"
       ]
     }
   }
