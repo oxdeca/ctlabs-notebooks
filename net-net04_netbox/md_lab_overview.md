@@ -19,9 +19,11 @@ The lab consists among others of these nodes:
 Netbox is configured to use AD for its users/groups. Netbox communicates with the the AD(`dc1`) via a slapd-proxy (`slapd1`).
 
 In the topology view, we `right-click` the node `nb1.ctlabs.internal` and choose `Web Interface (Port 8081)` to open the netbox webui.
+
 ![image](images/image_20261206-231705_6c23a0.png)
 
 **Netbox Users**
+
 Following users are available:
 
 | username  | password     | role   |
