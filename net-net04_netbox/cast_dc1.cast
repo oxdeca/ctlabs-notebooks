@@ -1,4 +1,4 @@
-{"version":2,"width":130,"height":47,"timestamp":1796620819,"title":"dc1 - 2026-12-07T05:20:19.141Z","env":{"TERM":"xterm-256color","SHELL":"/bin/bash"},"ctlabs":{"node":"dc1","recorder":"ctlabs"},"theme":{"fg":"#ffffff","bg":"#300a24","palette":"#2e3436:#cc0000:#4e9a06:#c4a000:#3465a4:#75507b:#06989a:#d3d3d3:#555753:#ef2929:#8ae234:#fce94f:#729fcf:#ad7fa8:#34e2e2:#eeeeec"}}
+{"version":2,"width":130,"height":47,"timestamp":1796620819,"title":"netbox users","env":{"TERM":"xterm-256color","SHELL":"/bin/bash"},"ctlabs":{"node":"dc1","recorder":"ctlabs"},"theme":{"fg":"#ffffff","bg":"#300a24","palette":"#2e3436:#cc0000:#4e9a06:#c4a000:#3465a4:#75507b:#06989a:#d3d3d3:#555753:#ef2929:#8ae234:#fce94f:#729fcf:#ad7fa8:#34e2e2:#eeeeec"}}
 [0.002799999952316284,"o","\u001b[31;1mroot@dc1\u001b[0m:\u001b[94;1m~\u001b[0m# \u001b[?2004h"]
 [1.1850999999046326,"o","samba-tool user show smithsc"]
 [2.2345999999046327,"o","\r\n\u001b[?2004l\r"]
