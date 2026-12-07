@@ -1,0 +1,54 @@
+# ------------------------------------------------------------------------------
+# File: net.net04.netbox.topo.01
+# ------------------------------------------------------------------------------
+
+      graph net04 {
+        graph [pad="0.5", esep="0.5", ranksep="1.4", overlap=false, splines=polyline, layout=neato, bgcolor="#1e293b", fontname="Helvetica, Arial, sans-serif", fontsize="16"]
+        node  [shape=rect, style="rounded,filled", fillcolor="#0f172a", penwidth="2.5", fontname="Helvetica, Arial, sans-serif", fontcolor="#f8fafc", margin="0.25,0.15"]
+        edge  [color="#64748b", penwidth="3.0", fontname="Helvetica, Arial, sans-serif", fontsize="12", fontcolor="#94a3b8"]
+
+        ns1 [color="#38bdf8", href="",target="_blank",tooltip="NS1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.10.11/24&#10;   ▪ eth0  ➔  192.168.99.26/24",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 ns1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.10.11/24</font></td></tr></table> >]
+        ns2 [color="#38bdf8", href="",target="_blank",tooltip="NS2  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.20.11/24&#10;   ▪ eth0  ➔  192.168.99.27/24",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 ns2.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.20.11/24</font></td></tr></table> >]
+        h1 [color="#38bdf8", href="https://192.168.100.163:1088",target="_blank",tooltip="H1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.10.12/24&#10;   ▪ eth0  ➔  192.168.99.28/24&#10;🔀 Port Forwarding:&#10;   ▪ Ext:1088  ➔  Int:8888 (tcp)&#10;[LINK:Web Interface (Port 1088)|https://192.168.100.163:1088]",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 h1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.10.12/24</font></td></tr></table> >]
+        h2 [color="#38bdf8", href="https://192.168.100.163:2088",target="_blank",tooltip="H2  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.20.12/24&#10;   ▪ eth0  ➔  192.168.99.29/24&#10;🔀 Port Forwarding:&#10;   ▪ Ext:2088  ➔  Int:8888 (tcp)&#10;[LINK:Web Interface (Port 2088)|https://192.168.100.163:2088]",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 h2.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.20.12/24</font></td></tr></table> >]
+        slapd1 [color="#38bdf8", href="",target="_blank",tooltip="SLAPD1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.10.13/24&#10;   ▪ eth0  ➔  192.168.99.30/24",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 slapd1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.10.13/24</font></td></tr></table> >]
+        dc1 [color="#38bdf8", href="",target="_blank",tooltip="DC1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.10.14/24&#10;   ▪ eth0  ➔  192.168.99.31/24",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 dc1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.10.14/24</font></td></tr></table> >]
+        nb1 [color="#38bdf8", href="https://192.168.100.163:8081",target="_blank",tooltip="NB1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.30.13/24&#10;   ▪ eth0  ➔  192.168.99.32/24&#10;🔀 Port Forwarding:&#10;   ▪ Ext:8081  ➔  Int:443 (tcp)&#10;[LINK:Web Interface (Port 8081)|https://192.168.100.163:8081]",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 nb1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.30.13/24</font></td></tr></table> >]
+        gua1 [color="#38bdf8", href="https://192.168.100.163:8082",target="_blank",tooltip="GUA1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.30.14/24&#10;   ▪ eth0  ➔  192.168.99.33/24&#10;🔀 Port Forwarding:&#10;   ▪ Ext:8082  ➔  Int:443 (tcp)&#10;[LINK:Web Interface (Port 8082)|https://192.168.100.163:8082]&#10;[LINK:guacamole|https://192.168.100.163:8082/guacamole]",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 gua1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.30.14/24</font></td></tr></table> >]
+        db1 [color="#38bdf8", href="",target="_blank",tooltip="DB1  [ Host ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.50.5/28&#10;   ▪ eth0  ➔  192.168.99.34/24",label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#38bdf8" point-size="16">💻 db1.ctlabs.internal</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.50.5/28</font></td></tr></table> >]
+
+        ro1 [color="#f59e0b", tooltip="RO1  [ Router ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth1  ➔  192.168.15.3/29&#10;   ▪ eth2  ➔  192.168.10.1/24&#10;   ▪ eth3  ➔  192.168.20.1/24&#10;   ▪ eth4  ➔  192.168.30.1/24&#10;   ▪ eth5  ➔  192.168.50.1/28&#10;   ▪ eth0  ➔  192.168.99.21/24", label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#f59e0b" point-size="16">🔀 ro1</font></b></td></tr></table> >]
+
+        sw1 [color="#10b981", tooltip="SW1  [ Switch ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth0  ➔  192.168.99.22/24", label=<<b><font point-size="16">🎛️ sw1</font></b>>]
+        sw2 [color="#10b981", tooltip="SW2  [ Switch ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth0  ➔  192.168.99.23/24", label=<<b><font point-size="16">🎛️ sw2</font></b>>]
+        sw3 [color="#10b981", tooltip="SW3  [ Switch ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth0  ➔  192.168.99.24/24", label=<<b><font point-size="16">🎛️ sw3</font></b>>]
+        sw4 [color="#10b981", tooltip="SW4  [ Switch ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🔌 Interfaces:&#10;   ▪ eth0  ➔  192.168.99.25/24", label=<<b><font point-size="16">🎛️ sw4</font></b>>]
+
+                natgw [color="#a855f7", tooltip="NATGW  [ Gateway ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🌐 IPv4: 192.168.15.1/29&#10;🔌 Interfaces:&#10;   ▪ eth0  ➔  192.168.99.20/24&#10;🔀 Port Forwarding:&#10;[TERM:ssh://root@192.168.15.1]", label=<<b><font point-size="16">🚪 natgw</font></b>>]
+
+          ro1 -- natgw
+          ro1 -- sw1
+          ro1 -- sw2
+          ro1 -- sw3
+          ro1 -- sw4
+          sw1 -- ns1
+          sw1 -- h1
+          sw1 -- slapd1
+          sw1 -- dc1
+          sw2 -- ns2
+          sw2 -- h2
+          sw3 -- nb1
+          sw3 -- gua1
+          sw4 -- db1
+
+
+        ctlabs_host [color="#ec4899", tooltip="CTLABS_HOST  [ Hypervisor ]&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;ℹ️ Host VM: net04-vm1&#10;━━━━━━━━━━━━━━━━━━━━━━━━&#10;🌐 IPv4: 192.168.100.163", label=< <table cellborder="0" border="0" cellspacing="0" cellpadding="4"><tr><td><b><font color="#ec4899" point-size="16">🏢 net04-vm1</font></b></td></tr><tr><td><font color="#cbd5e1" point-size="12">192.168.100.163</font></td></tr></table> >]
+          ctlabs_host -- natgw [color="#ec4899", style="dashed", penwidth="2.0"]
+
+          fontsize  = "20"
+          fontcolor = "#f8fafc"
+          label     = "net04 [Netbox Lab]"
+          labelloc  = top
+          labeljust = left
+      }
+    
