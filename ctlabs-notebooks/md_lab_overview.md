@@ -1,20 +1,36 @@
 # Netbox Lab
 
-1. Start the lab `net/net04`
-![image](images/image_20261206-232049_baf8d8.png)
+The lab consists among others of these nodes:
 
-The lab topology looks like this:
+| node   | description    |
+| ------ | -------------- |
+| nb1    | netbox         |
+| db1    | postgres/redis |
+| dc1    | ad-dc          |
+| slapd1 | openldap       |
+
 ![net.net04.netbox.topo.01](images/net.net04.netbox.topo.01.svg)
 
-I.e. we'll use an Active Directory (samba ad-dc) to store the users and netbox is configured to use a slapd (proxy) to connect to the AD.
+## Start the lab `net/net04`
+![image](images/image_20261206-232049_baf8d8.png)
 
-2. Right-Clilck the node `nb1.ctlabs.internal` and choose `Web Interface (Port 8081)` to open netbox.
+
+## Netbox Login
+Netbox is configured to use AD for its users/groups. Netbox communicates with the the AD(`dc1`) via a slapd-proxy (`slapd1`).
+
+In the topology view, we `right-click` the node `nb1.ctlabs.internal` and choose `Web Interface (Port 8081)` to open the netbox webui.
 ![image](images/image_20261206-231705_6c23a0.png)
 
-3. Login into Netbox
+**Netbox Users**
+Following users are available:
 
 | username  | password     | role   |
 | --------- | ------------ | ------ |
 | `smithsc` | `secret123!` | admin  |
 | `jonesmi` | `secret123!` | user   |
 
+We login as `smithsc`
+![image](images/image_20261206-233705_8ab14d.png)
+
+and once logged in see the dashboard
+![image](images/image_20261206-233745_e266f3.png)
