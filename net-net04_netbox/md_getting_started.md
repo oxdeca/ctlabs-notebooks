@@ -47,4 +47,4 @@ We login as `smithsc`
 
 and once logged in we can see the dashboard
 
-![netbox dashboard](images/image_20261206-233745_e266f3.png){width: 600}
+![netbox dashboard](images/image_20261206-233745_e266f3.png =600)
