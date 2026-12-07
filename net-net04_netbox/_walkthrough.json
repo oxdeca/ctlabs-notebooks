@@ -5,9 +5,19 @@
   "recording_ids": [
     "md_netbox_overview",
     "cast_netbox_users_ad",
-    "md_pynetbox"
+    "md_pynetbox",
+    "fld_new_folder"
   ],
   "unintegrated_ids": [
 
-  ]
+  ],
+  "folders": {
+    "fld_new_folder": {
+      "title": "New Folder",
+      "collapsed": false,
+      "recording_ids": [
+
+      ]
+    }
+  }
 }
