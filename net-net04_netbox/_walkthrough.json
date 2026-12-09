@@ -5,8 +5,7 @@
   "recording_ids": [
     "fld_new_folder_1",
     "fld_new_folder",
-    "fld_new_folder_2",
-    "cast_h1_-_2026-12-07t14_24_02.608z"
+    "fld_new_folder_2"
   ],
   "unintegrated_ids": [
 
@@ -16,7 +15,8 @@
       "title": "rest-api",
       "collapsed": false,
       "recording_ids": [
-        "md_pynetbox"
+        "md_pynetbox",
+        "cast_h1_-_2026-12-07t14_24_02.608z"
       ]
     },
     "fld_new_folder_1": {
