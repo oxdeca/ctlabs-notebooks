@@ -1,6 +1,6 @@
 # Container Images
 
-## Building Images
+## Default Images
 The main images can be build with the provided Makefile in `ctlabs/images/Makefile`.
 
 ```bash
