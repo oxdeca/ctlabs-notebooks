@@ -1,3 +1,5 @@
-# Step Note
+# Ansible Role ctlabs_netbox
 
-Add your step notes or instructions here.
+https://github.com/oxdeca/ctlabs-ansible/tree/main/roles/ctlabs_netbox
+
+
