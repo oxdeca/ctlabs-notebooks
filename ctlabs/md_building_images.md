@@ -1,3 +1,0 @@
-# Container Images
-
-## Building Images
